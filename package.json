@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "lerna": "^9.0.7",
-    "sherif": "^0.7.0"
+    "sherif": "^0.11.0"
   },
   "overrides": {
     "@angular-devkit/build-angular": {
